@@ -1,9 +1,13 @@
 99 multiplication table
 
 for i in range(1 , 10):
+
     tmp = ""
+
     for j in range( 1,i+1):
+
         tmp += "{}*{}={}  ".format(j,i,j*i)
+
     print(tmp)
 
 
