@@ -1,4 +1,4 @@
-99 multiplication table
+99 multiplication table：
 
 
 for i in range(1 , 10):
