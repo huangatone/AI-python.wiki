@@ -1,4 +1,4 @@
-99 multiplication table：
+5 lines code to print 99 multiplication table：
 
 ：
 
